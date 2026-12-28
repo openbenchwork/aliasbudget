@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aliasbudget"
+version = "0.1.0"
+description = "Context-conditioned agent tool collision audit and minimum public-name alias repair"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [{ name = "openbenchwork contributors" }]
+dependencies = ["openai-agents==0.19.2"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+
+[project.scripts]
+aliasbudget = "aliasbudget.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aliasbudget"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "live: real OpenAI Agents SDK Runner dispatch tests (offline deterministic local model stub)",
+]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".venv", ".runtime"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

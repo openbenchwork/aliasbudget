@@ -1,0 +1,101 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Execute eight registries across 16 contexts and two registration orders, for exactly 256 registry-context-order combinations.",
+      "id": "C1",
+      "observed": {
+        "matrix.executed": 256
+      },
+      "passed": true,
+      "threshold": "matrix.executed == 256"
+    },
+    {
+      "description": "Reproduce at least 12 genuinely unreachable implementation/context pairs across explicit duplicate names and SDK-generated agent names.",
+      "id": "C2",
+      "observed": {
+        "baseline.collision_families": 2,
+        "baseline.unreachable_pairs": 72
+      },
+      "passed": true,
+      "threshold": "baseline.unreachable_pairs >= 12 and baseline.collision_families >= 2"
+    },
+    {
+      "description": "Report zero collisions for 16 designated safe combinations where same-name tools are mutually exclusive.",
+      "id": "C3",
+      "observed": {
+        "safe_controls.checked": 16,
+        "safe_controls.false_positives": 0
+      },
+      "passed": true,
+      "threshold": "safe_controls.checked == 16 and safe_controls.false_positives == 0"
+    },
+    {
+      "description": "Match independently enumerated minimum rename counts for six feasible registries and correctly classify two protected-name registries as infeasible.",
+      "id": "C4",
+      "observed": {
+        "solver.correct_infeasible": 2,
+        "solver.optimal": 6
+      },
+      "passed": true,
+      "threshold": "solver.optimal == 6 and solver.correct_infeasible == 2"
+    },
+    {
+      "description": "Replay every feasible repaired registry across all contexts and both registration orders with zero unreachable enabled implementations and zero protected-name changes.",
+      "id": "C5",
+      "observed": {
+        "repair.combinations": 192,
+        "repair.protected_changes": 0,
+        "repair.unreachable": 0
+      },
+      "passed": true,
+      "threshold": "repair.combinations == 192 and repair.unreachable == 0 and repair.protected_changes == 0"
+    }
+  ],
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "Actual SDK dispatch cannot reproduce both collision families offline.",
+      "id": "K1",
+      "observed": {
+        "agent_derived_unreachable_pairs": 16,
+        "explicit_duplicate_unreachable_pairs": 56,
+        "verified_families": [
+          "explicit_duplicate",
+          "agent_derived"
+        ]
+      },
+      "triggered": false
+    },
+    {
+      "description": "The tool flags mutually exclusive capabilities as unsafe.",
+      "id": "K2",
+      "observed": {
+        "safe_controls.checked": 16,
+        "safe_controls.false_positives": 0,
+        "safe_controls.unexpected_unreachable": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any feasible repair exceeds the independently established minimum rename count.",
+      "id": "K3",
+      "observed": {
+        "max_excess_over_independent_min": 0,
+        "violations": []
+      },
+      "triggered": false
+    },
+    {
+      "description": "A renamed registry remains order-dependent or changes a protected name.",
+      "id": "K4",
+      "observed": {
+        "repair.order_dependent": 0,
+        "repair.protected_changes": 0
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema_version": 1
+}

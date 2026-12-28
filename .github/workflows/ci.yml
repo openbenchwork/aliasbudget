@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: Offline unit, lint, build, gate-from-reports
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+
+      - name: Install Python 3.12
+        run: uv python install 3.12
+
+      - name: Sync locked dependencies (including dev tools)
+        run: uv sync --frozen --extra dev
+
+      - name: Ruff lint
+        run: uv run --no-sync ruff check .
+
+      - name: Offline tests
+        run: uv run --no-sync pytest -m "not live"
+
+      - name: Recompute gate from checked-in evidence and verify it matches
+        run: |
+          uv run --no-sync python experiments/check_gate.py --reports-dir reports --out /tmp/gate.json
+          diff -u reports/gate.json /tmp/gate.json
+
+      - name: Build package
+        run: uv build
+
+  live-sdk:
+    name: Live real-SDK tests and deterministic gate freshness
+    runs-on: ubuntu-latest
+    env:
+      # Explicitly no paid API keys or secrets are needed or provided.
+      OPENAI_API_KEY: ""
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+
+      - name: Install Python 3.12
+        run: uv python install 3.12
+
+      - name: Sync locked dependencies (including dev tools)
+        run: uv sync --frozen --extra dev
+
+      - name: Run full real-SDK gate command
+        run: uv run --no-sync python -m aliasbudget gate --suite fixtures/registries.json
+
+      - name: Regenerate reports and verify checked-in evidence is fresh and deterministic
+        run: |
+          uv run --no-sync python experiments/regenerate_reports.py
+          uv run --no-sync python experiments/check_gate.py
+          git diff --exit-code -- reports/
+          test -z "$(git status --porcelain -- reports/)"
+
+      - name: Full test suite (offline unit + live real-SDK)
+        run: uv run --no-sync pytest
+
+      - name: Ruff format check
+        run: uv run --no-sync ruff format --check src tests experiments

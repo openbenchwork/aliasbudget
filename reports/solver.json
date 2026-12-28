@@ -1,0 +1,529 @@
+{
+  "correct_infeasible": 2,
+  "feasible_count": 6,
+  "infeasible_count": 2,
+  "max_subsets_enumerated": 91,
+  "max_tools": 12,
+  "optimal": 6,
+  "oracle_min_by_registry": {
+    "admin_triage": 1,
+    "feature_flag_clique": 2,
+    "large_registry": 3,
+    "multi_collision": 3,
+    "orders_explicit": 1,
+    "protected_agent_infeasible": null,
+    "protected_explicit_infeasible": null,
+    "support_agents": 2
+  },
+  "registries": [
+    {
+      "alias_plan_valid": true,
+      "conflict_edges": [
+        [
+          "r1_orders_billing",
+          "r1_orders_support"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": null,
+        "branches_explored": 1,
+        "cover": [
+          "r1_orders_billing"
+        ],
+        "feasible": true,
+        "min_renames": 1,
+        "protected_forced": [
+          "r1_orders_billing"
+        ],
+        "reason": null
+      },
+      "protected_ids": [
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "registry_id": "orders_explicit",
+      "solver": {
+        "aliases": {
+          "r1_orders_billing": "lookup_customer__r1_orders_billing"
+        },
+        "conflict_edges": [
+          [
+            "r1_orders_billing",
+            "r1_orders_support"
+          ]
+        ],
+        "feasible": true,
+        "min_renames": 1,
+        "protected_ids": [
+          "r1_orders_support",
+          "r1_status"
+        ],
+        "reason": null,
+        "renamed_ids": [
+          "r1_orders_billing"
+        ],
+        "subset_budget": 4096,
+        "subset_space": 64,
+        "subsets_enumerated": 2
+      },
+      "tools_count": 6
+    },
+    {
+      "alias_plan_valid": true,
+      "conflict_edges": [
+        [
+          "r2_invoice_admin",
+          "r2_invoice_support"
+        ],
+        [
+          "r2_refund_billing",
+          "r2_refund_support"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": null,
+        "branches_explored": 1,
+        "cover": [
+          "r2_invoice_admin",
+          "r2_refund_support"
+        ],
+        "feasible": true,
+        "min_renames": 2,
+        "protected_forced": [
+          "r2_invoice_admin",
+          "r2_refund_support"
+        ],
+        "reason": null
+      },
+      "protected_ids": [
+        "r2_invoice_support",
+        "r2_refund_billing"
+      ],
+      "registry_id": "support_agents",
+      "solver": {
+        "aliases": {
+          "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+          "r2_refund_support": "refund_helper__r2_refund_support"
+        },
+        "conflict_edges": [
+          [
+            "r2_invoice_admin",
+            "r2_invoice_support"
+          ],
+          [
+            "r2_refund_billing",
+            "r2_refund_support"
+          ]
+        ],
+        "feasible": true,
+        "min_renames": 2,
+        "protected_ids": [
+          "r2_invoice_support",
+          "r2_refund_billing"
+        ],
+        "reason": null,
+        "renamed_ids": [
+          "r2_refund_support",
+          "r2_invoice_admin"
+        ],
+        "subset_budget": 4096,
+        "subset_space": 64,
+        "subsets_enumerated": 13
+      },
+      "tools_count": 6
+    },
+    {
+      "alias_plan_valid": true,
+      "conflict_edges": [
+        [
+          "r3_triage_admin",
+          "r3_triage_billing_support"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": null,
+        "branches_explored": 3,
+        "cover": [
+          "r3_triage_admin"
+        ],
+        "feasible": true,
+        "min_renames": 1,
+        "protected_forced": [],
+        "reason": null
+      },
+      "protected_ids": [
+        "r3_escalate"
+      ],
+      "registry_id": "admin_triage",
+      "solver": {
+        "aliases": {
+          "r3_triage_billing_support": "triage_ticket__r3_triage_billing_support"
+        },
+        "conflict_edges": [
+          [
+            "r3_triage_admin",
+            "r3_triage_billing_support"
+          ]
+        ],
+        "feasible": true,
+        "min_renames": 1,
+        "protected_ids": [
+          "r3_escalate"
+        ],
+        "reason": null,
+        "renamed_ids": [
+          "r3_triage_billing_support"
+        ],
+        "subset_budget": 4096,
+        "subset_space": 64,
+        "subsets_enumerated": 2
+      },
+      "tools_count": 6
+    },
+    {
+      "alias_plan_valid": true,
+      "conflict_edges": [
+        [
+          "r4_flag_admin",
+          "r4_flag_billing"
+        ],
+        [
+          "r4_flag_admin",
+          "r4_flag_support"
+        ],
+        [
+          "r4_flag_billing",
+          "r4_flag_support"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": null,
+        "branches_explored": 1,
+        "cover": [
+          "r4_flag_billing",
+          "r4_flag_support"
+        ],
+        "feasible": true,
+        "min_renames": 2,
+        "protected_forced": [
+          "r4_flag_billing",
+          "r4_flag_support"
+        ],
+        "reason": null
+      },
+      "protected_ids": [
+        "r4_audit",
+        "r4_flag_admin"
+      ],
+      "registry_id": "feature_flag_clique",
+      "solver": {
+        "aliases": {
+          "r4_flag_billing": "feature_flag__r4_flag_billing",
+          "r4_flag_support": "feature_flag__r4_flag_support"
+        },
+        "conflict_edges": [
+          [
+            "r4_flag_admin",
+            "r4_flag_billing"
+          ],
+          [
+            "r4_flag_admin",
+            "r4_flag_support"
+          ],
+          [
+            "r4_flag_billing",
+            "r4_flag_support"
+          ]
+        ],
+        "feasible": true,
+        "min_renames": 2,
+        "protected_ids": [
+          "r4_audit",
+          "r4_flag_admin"
+        ],
+        "reason": null,
+        "renamed_ids": [
+          "r4_flag_billing",
+          "r4_flag_support"
+        ],
+        "subset_budget": 4096,
+        "subset_space": 128,
+        "subsets_enumerated": 9
+      },
+      "tools_count": 7
+    },
+    {
+      "alias_plan_valid": true,
+      "conflict_edges": [
+        [
+          "r5_account_agent_admin",
+          "r5_account_agent_billing"
+        ],
+        [
+          "r5_receipt_admin",
+          "r5_receipt_support"
+        ],
+        [
+          "r5_search_billing",
+          "r5_search_support"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": null,
+        "branches_explored": 7,
+        "cover": [
+          "r5_account_agent_admin",
+          "r5_receipt_admin",
+          "r5_search_billing"
+        ],
+        "feasible": true,
+        "min_renames": 3,
+        "protected_forced": [
+          "r5_receipt_admin"
+        ],
+        "reason": null
+      },
+      "protected_ids": [
+        "r5_ping",
+        "r5_receipt_support"
+      ],
+      "registry_id": "multi_collision",
+      "solver": {
+        "aliases": {
+          "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+          "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+          "r5_search_billing": "search_orders__r5_search_billing"
+        },
+        "conflict_edges": [
+          [
+            "r5_account_agent_admin",
+            "r5_account_agent_billing"
+          ],
+          [
+            "r5_receipt_admin",
+            "r5_receipt_support"
+          ],
+          [
+            "r5_search_billing",
+            "r5_search_support"
+          ]
+        ],
+        "feasible": true,
+        "min_renames": 3,
+        "protected_ids": [
+          "r5_ping",
+          "r5_receipt_support"
+        ],
+        "reason": null,
+        "renamed_ids": [
+          "r5_search_billing",
+          "r5_account_agent_admin",
+          "r5_receipt_admin"
+        ],
+        "subset_budget": 4096,
+        "subset_space": 128,
+        "subsets_enumerated": 37
+      },
+      "tools_count": 7
+    },
+    {
+      "alias_plan_valid": true,
+      "conflict_edges": [
+        [
+          "r6_customer_billing",
+          "r6_customer_support"
+        ],
+        [
+          "r6_kyc_admin",
+          "r6_kyc_billing"
+        ],
+        [
+          "r6_ledger_admin",
+          "r6_ledger_support"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": null,
+        "branches_explored": 7,
+        "cover": [
+          "r6_customer_billing",
+          "r6_kyc_admin",
+          "r6_ledger_admin"
+        ],
+        "feasible": true,
+        "min_renames": 3,
+        "protected_forced": [
+          "r6_customer_billing"
+        ],
+        "reason": null
+      },
+      "protected_ids": [
+        "r6_customer_support",
+        "r6_health_ping"
+      ],
+      "registry_id": "large_registry",
+      "solver": {
+        "aliases": {
+          "r6_customer_billing": "customer_sync__r6_customer_billing",
+          "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+          "r6_ledger_support": "ledger_post__r6_ledger_support"
+        },
+        "conflict_edges": [
+          [
+            "r6_customer_billing",
+            "r6_customer_support"
+          ],
+          [
+            "r6_kyc_admin",
+            "r6_kyc_billing"
+          ],
+          [
+            "r6_ledger_admin",
+            "r6_ledger_support"
+          ]
+        ],
+        "feasible": true,
+        "min_renames": 3,
+        "protected_ids": [
+          "r6_customer_support",
+          "r6_health_ping"
+        ],
+        "reason": null,
+        "renamed_ids": [
+          "r6_customer_billing",
+          "r6_kyc_admin",
+          "r6_ledger_support"
+        ],
+        "subset_budget": 4096,
+        "subset_space": 4096,
+        "subsets_enumerated": 91
+      },
+      "tools_count": 12
+    },
+    {
+      "alias_plan_valid": null,
+      "conflict_edges": [
+        [
+          "r7_place_legacy",
+          "r7_place_new"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": [
+          "r7_place_legacy",
+          "r7_place_new"
+        ],
+        "branches_explored": 1,
+        "cover": [],
+        "feasible": false,
+        "min_renames": null,
+        "protected_forced": [],
+        "reason": "protected_protected_edge"
+      },
+      "protected_ids": [
+        "r7_place_legacy",
+        "r7_place_new"
+      ],
+      "registry_id": "protected_explicit_infeasible",
+      "solver": {
+        "aliases": {},
+        "conflict_edges": [
+          [
+            "r7_place_legacy",
+            "r7_place_new"
+          ]
+        ],
+        "feasible": false,
+        "min_renames": null,
+        "protected_ids": [
+          "r7_place_legacy",
+          "r7_place_new"
+        ],
+        "reason": "no subset of unprotected implementations covers all conflict edges",
+        "renamed_ids": [],
+        "subset_budget": 4096,
+        "subset_space": 64,
+        "subsets_enumerated": 64
+      },
+      "tools_count": 6
+    },
+    {
+      "alias_plan_valid": null,
+      "conflict_edges": [
+        [
+          "r8_export_admin",
+          "r8_export_support"
+        ],
+        [
+          "r8_priority_admin",
+          "r8_priority_billing"
+        ]
+      ],
+      "match": true,
+      "oracle": {
+        "bad_edge": [
+          "r8_priority_admin",
+          "r8_priority_billing"
+        ],
+        "branches_explored": 1,
+        "cover": [],
+        "feasible": false,
+        "min_renames": null,
+        "protected_forced": [],
+        "reason": "protected_protected_edge"
+      },
+      "protected_ids": [
+        "r8_priority_admin",
+        "r8_priority_billing",
+        "r8_receipt_read"
+      ],
+      "registry_id": "protected_agent_infeasible",
+      "solver": {
+        "aliases": {},
+        "conflict_edges": [
+          [
+            "r8_export_admin",
+            "r8_export_support"
+          ],
+          [
+            "r8_priority_admin",
+            "r8_priority_billing"
+          ]
+        ],
+        "feasible": false,
+        "min_renames": null,
+        "protected_ids": [
+          "r8_priority_admin",
+          "r8_priority_billing",
+          "r8_receipt_read"
+        ],
+        "reason": "no subset of unprotected implementations covers all conflict edges",
+        "renamed_ids": [],
+        "subset_budget": 4096,
+        "subset_space": 64,
+        "subsets_enumerated": 64
+      },
+      "tools_count": 6
+    }
+  ],
+  "renames_by_registry": {
+    "admin_triage": 1,
+    "feature_flag_clique": 2,
+    "large_registry": 3,
+    "multi_collision": 3,
+    "orders_explicit": 1,
+    "protected_agent_infeasible": null,
+    "protected_explicit_infeasible": null,
+    "support_agents": 2
+  },
+  "schema_version": 1,
+  "subset_budget": 4096,
+  "total_subsets_enumerated": 282
+}

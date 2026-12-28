@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "description": "Aliasbudget capability-conditioned tool-registry suite. Each registry has at most 12 implementations and four Boolean capability flags. Effective public names for agent-as-tool implementations are derived by the real OpenAI Agents SDK from the agent name (unless an alias override is applied during repair).",
+  "flags": ["billing", "support", "admin", "beta"],
+  "orders": ["forward", "reverse"],
+  "registries": [
+    {
+      "id": "orders_explicit",
+      "title": "Explicit duplicate lookup with a protected endpoint and a mutually exclusive catalog pair",
+      "tools": [
+        {
+          "id": "r1_orders_billing",
+          "kind": "function",
+          "name": "lookup_customer",
+          "description": "Billing-order customer lookup",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r1_orders_support",
+          "kind": "function",
+          "name": "lookup_customer",
+          "description": "Support-order customer lookup",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r1_catalog_billing",
+          "kind": "function",
+          "name": "catalog_item",
+          "description": "Billing catalog item",
+          "enable_when": {"all": ["billing"], "not": []},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r1_catalog_other",
+          "kind": "function",
+          "name": "catalog_item",
+          "description": "Non-billing catalog item",
+          "enable_when": {"all": [], "not": ["billing"]},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r1_status",
+          "kind": "function",
+          "name": "order_status",
+          "description": "Order status",
+          "enable_when": {"all": [], "not": []},
+          "protected": true,
+          "family": "unique"
+        },
+        {
+          "id": "r1_note",
+          "kind": "function",
+          "name": "order_note",
+          "description": "Support order note",
+          "enable_when": {"all": ["support"], "not": []},
+          "protected": false,
+          "family": "unique"
+        }
+      ]
+    },
+    {
+      "id": "support_agents",
+      "title": "Agent-derived duplicate refund tool, explicit invoice duplicate, and mutually exclusive agent pair",
+      "tools": [
+        {
+          "id": "r2_refund_billing",
+          "kind": "agent",
+          "name": "Refund Helper",
+          "description": "Billing refund agent",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": true,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r2_refund_support",
+          "kind": "agent",
+          "name": "refund-helper",
+          "description": "Support refund agent",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": false,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r2_invoice_admin",
+          "kind": "function",
+          "name": "invoice_lookup",
+          "description": "Admin invoice lookup",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r2_invoice_support",
+          "kind": "function",
+          "name": "invoice_lookup",
+          "description": "Support invoice lookup",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r2_audit_billing",
+          "kind": "agent",
+          "name": "Policy Check",
+          "description": "Billing policy agent",
+          "enable_when": {"all": ["billing"], "not": []},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r2_audit_other",
+          "kind": "agent",
+          "name": "policy_check",
+          "description": "Non-billing policy agent",
+          "enable_when": {"all": [], "not": ["billing"]},
+          "protected": false,
+          "family": "mutually_exclusive"
+        }
+      ]
+    },
+    {
+      "id": "admin_triage",
+      "title": "Duplicate only when billing, support and admin are simultaneously enabled",
+      "tools": [
+        {
+          "id": "r3_triage_billing_support",
+          "kind": "function",
+          "name": "triage_ticket",
+          "description": "Billing+support triage",
+          "enable_when": {"all": ["billing", "support"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r3_triage_admin",
+          "kind": "function",
+          "name": "triage_ticket",
+          "description": "Admin triage",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r3_queue_admin",
+          "kind": "function",
+          "name": "queue_owner",
+          "description": "Admin queue owner",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r3_queue_other",
+          "kind": "function",
+          "name": "queue_owner",
+          "description": "Non-admin queue owner",
+          "enable_when": {"all": [], "not": ["admin"]},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r3_escalate",
+          "kind": "function",
+          "name": "escalate_case",
+          "description": "Billing escalation",
+          "enable_when": {"all": ["billing"], "not": []},
+          "protected": true,
+          "family": "unique"
+        },
+        {
+          "id": "r3_close",
+          "kind": "function",
+          "name": "close_case",
+          "description": "Admin close",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": false,
+          "family": "unique"
+        }
+      ]
+    },
+    {
+      "id": "feature_flag_clique",
+      "title": "Three-way same-name clique requiring two renames, with a protected member",
+      "tools": [
+        {
+          "id": "r4_flag_billing",
+          "kind": "function",
+          "name": "feature_flag",
+          "description": "Billing feature flag",
+          "enable_when": {"all": ["billing"], "not": []},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r4_flag_support",
+          "kind": "function",
+          "name": "feature_flag",
+          "description": "Support feature flag",
+          "enable_when": {"all": ["support"], "not": []},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r4_flag_admin",
+          "kind": "function",
+          "name": "feature_flag",
+          "description": "Admin feature flag",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r4_export_on",
+          "kind": "function",
+          "name": "export_format",
+          "description": "Beta export format",
+          "enable_when": {"all": ["beta"], "not": []},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r4_export_off",
+          "kind": "function",
+          "name": "export_format",
+          "description": "GA export format",
+          "enable_when": {"all": [], "not": ["beta"]},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r4_audit",
+          "kind": "function",
+          "name": "audit_log",
+          "description": "Admin audit log",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": true,
+          "family": "unique"
+        },
+        {
+          "id": "r4_profile",
+          "kind": "function",
+          "name": "profile_read",
+          "description": "Non-beta profile read",
+          "enable_when": {"all": [], "not": ["beta"]},
+          "protected": false,
+          "family": "unique"
+        }
+      ]
+    },
+    {
+      "id": "multi_collision",
+      "title": "Two disjoint duplicate pairs plus a protected-forced agent collision (minimum three renames)",
+      "tools": [
+        {
+          "id": "r5_search_billing",
+          "kind": "function",
+          "name": "search_orders",
+          "description": "Billing order search",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r5_search_support",
+          "kind": "function",
+          "name": "search_orders",
+          "description": "Support order search",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r5_account_agent_admin",
+          "kind": "agent",
+          "name": "Account Lookup",
+          "description": "Admin account agent",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r5_account_agent_billing",
+          "kind": "agent",
+          "name": "account-lookup",
+          "description": "Billing account agent",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": false,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r5_receipt_support",
+          "kind": "function",
+          "name": "send_receipt",
+          "description": "Support receipt",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r5_receipt_admin",
+          "kind": "function",
+          "name": "send_receipt",
+          "description": "Admin receipt",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r5_ping",
+          "kind": "function",
+          "name": "ping",
+          "description": "Health ping",
+          "enable_when": {"all": [], "not": []},
+          "protected": true,
+          "family": "unique"
+        }
+      ]
+    },
+    {
+      "id": "large_registry",
+      "title": "Twelve-implementation registry exercising the full 2^12=4096 subset bound",
+      "tools": [
+        {
+          "id": "r6_customer_billing",
+          "kind": "function",
+          "name": "customer_sync",
+          "description": "Billing customer sync",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r6_customer_support",
+          "kind": "function",
+          "name": "customer_sync",
+          "description": "Support customer sync",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r6_kyc_admin",
+          "kind": "agent",
+          "name": "KYC Check",
+          "description": "Admin KYC agent",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r6_kyc_billing",
+          "kind": "agent",
+          "name": "kyc-check",
+          "description": "Billing KYC agent",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": false,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r6_ledger_support",
+          "kind": "function",
+          "name": "ledger_post",
+          "description": "Support ledger post",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r6_ledger_admin",
+          "kind": "function",
+          "name": "ledger_post",
+          "description": "Admin ledger post",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r6_promo_beta",
+          "kind": "function",
+          "name": "promo_code",
+          "description": "Beta promo code",
+          "enable_when": {"all": ["beta"], "not": []},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r6_promo_ga",
+          "kind": "function",
+          "name": "promo_code",
+          "description": "GA promo code",
+          "enable_when": {"all": [], "not": ["beta"]},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r6_health_ping",
+          "kind": "function",
+          "name": "health_ping",
+          "description": "Health ping",
+          "enable_when": {"all": [], "not": []},
+          "protected": true,
+          "family": "unique"
+        },
+        {
+          "id": "r6_metrics_read",
+          "kind": "function",
+          "name": "metrics_read",
+          "description": "Admin metrics",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": false,
+          "family": "unique"
+        },
+        {
+          "id": "r6_profile_read",
+          "kind": "function",
+          "name": "profile_read",
+          "description": "Non-beta profile",
+          "enable_when": {"all": [], "not": ["beta"]},
+          "protected": false,
+          "family": "unique"
+        },
+        {
+          "id": "r6_export_csv",
+          "kind": "function",
+          "name": "export_csv",
+          "description": "Beta export",
+          "enable_when": {"all": ["beta"], "not": []},
+          "protected": false,
+          "family": "unique"
+        }
+      ]
+    },
+    {
+      "id": "protected_explicit_infeasible",
+      "title": "Two protected implementations share an explicit public name in overlapping contexts (infeasible)",
+      "tools": [
+        {
+          "id": "r7_place_legacy",
+          "kind": "function",
+          "name": "place_order",
+          "description": "Legacy protected placement",
+          "enable_when": {"all": ["billing"], "not": []},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r7_place_new",
+          "kind": "function",
+          "name": "place_order",
+          "description": "New protected placement",
+          "enable_when": {"all": ["support"], "not": []},
+          "protected": true,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r7_migrate_agent_admin",
+          "kind": "agent",
+          "name": "Migrate Tool",
+          "description": "Admin migration agent",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r7_migrate_agent_other",
+          "kind": "agent",
+          "name": "migrate_tool",
+          "description": "Non-admin migration agent",
+          "enable_when": {"all": [], "not": ["admin"]},
+          "protected": false,
+          "family": "mutually_exclusive"
+        },
+        {
+          "id": "r7_health",
+          "kind": "function",
+          "name": "health",
+          "description": "Health check",
+          "enable_when": {"all": [], "not": []},
+          "protected": false,
+          "family": "unique"
+        },
+        {
+          "id": "r7_audit",
+          "kind": "function",
+          "name": "audit_read",
+          "description": "Admin audit",
+          "enable_when": {"all": ["admin"], "not": []},
+          "protected": false,
+          "family": "unique"
+        }
+      ]
+    },
+    {
+      "id": "protected_agent_infeasible",
+      "title": "Two protected agents collapse to one SDK-derived tool name in overlapping contexts (infeasible)",
+      "tools": [
+        {
+          "id": "r8_priority_admin",
+          "kind": "agent",
+          "name": "Priority Queue",
+          "description": "Admin priority agent",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": true,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r8_priority_billing",
+          "kind": "agent",
+          "name": "priority-queue",
+          "description": "Billing priority agent",
+          "enable_when": {"all": ["billing"], "not": ["beta"]},
+          "protected": true,
+          "family": "agent_derived"
+        },
+        {
+          "id": "r8_export_support",
+          "kind": "function",
+          "name": "export_format",
+          "description": "Support export",
+          "enable_when": {"all": ["support"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r8_export_admin",
+          "kind": "function",
+          "name": "export_format",
+          "description": "Admin export",
+          "enable_when": {"all": ["admin"], "not": ["beta"]},
+          "protected": false,
+          "family": "explicit_duplicate"
+        },
+        {
+          "id": "r8_receipt_read",
+          "kind": "function",
+          "name": "receipt_read",
+          "description": "Receipt read",
+          "enable_when": {"all": [], "not": []},
+          "protected": true,
+          "family": "unique"
+        },
+        {
+          "id": "r8_diag_read",
+          "kind": "function",
+          "name": "diag_read",
+          "description": "Beta diagnostics",
+          "enable_when": {"all": ["beta"], "not": []},
+          "protected": false,
+          "family": "unique"
+        }
+      ]
+    }
+  ],
+  "safe_controls": [
+    {"registry_id": "orders_explicit", "context_id": "1000", "order": "forward"},
+    {"registry_id": "orders_explicit", "context_id": "1000", "order": "reverse"},
+    {"registry_id": "orders_explicit", "context_id": "0001", "order": "forward"},
+    {"registry_id": "orders_explicit", "context_id": "0001", "order": "reverse"},
+    {"registry_id": "support_agents", "context_id": "1000", "order": "forward"},
+    {"registry_id": "support_agents", "context_id": "1000", "order": "reverse"},
+    {"registry_id": "support_agents", "context_id": "0010", "order": "forward"},
+    {"registry_id": "support_agents", "context_id": "0010", "order": "reverse"},
+    {"registry_id": "feature_flag_clique", "context_id": "1000", "order": "forward"},
+    {"registry_id": "feature_flag_clique", "context_id": "1000", "order": "reverse"},
+    {"registry_id": "feature_flag_clique", "context_id": "0001", "order": "forward"},
+    {"registry_id": "feature_flag_clique", "context_id": "0001", "order": "reverse"},
+    {"registry_id": "large_registry", "context_id": "1000", "order": "forward"},
+    {"registry_id": "large_registry", "context_id": "1000", "order": "reverse"},
+    {"registry_id": "large_registry", "context_id": "0001", "order": "forward"},
+    {"registry_id": "large_registry", "context_id": "0001", "order": "reverse"}
+  ]
+}

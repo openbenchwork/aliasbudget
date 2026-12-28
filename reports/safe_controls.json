@@ -1,0 +1,214 @@
+{
+  "checked": 16,
+  "combinations": [
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "catalog_item",
+        "lookup_customer"
+      ],
+      "order": "forward",
+      "registry_id": "orders_explicit"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "catalog_item",
+        "lookup_customer"
+      ],
+      "order": "reverse",
+      "registry_id": "orders_explicit"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0001",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "catalog_item",
+        "lookup_customer"
+      ],
+      "order": "forward",
+      "registry_id": "orders_explicit"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0001",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "catalog_item",
+        "lookup_customer"
+      ],
+      "order": "reverse",
+      "registry_id": "orders_explicit"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "invoice_lookup",
+        "policy_check",
+        "refund_helper"
+      ],
+      "order": "forward",
+      "registry_id": "support_agents"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "invoice_lookup",
+        "policy_check",
+        "refund_helper"
+      ],
+      "order": "reverse",
+      "registry_id": "support_agents"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0010",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "invoice_lookup",
+        "policy_check",
+        "refund_helper"
+      ],
+      "order": "forward",
+      "registry_id": "support_agents"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0010",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "invoice_lookup",
+        "policy_check",
+        "refund_helper"
+      ],
+      "order": "reverse",
+      "registry_id": "support_agents"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "export_format",
+        "feature_flag"
+      ],
+      "order": "forward",
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "export_format",
+        "feature_flag"
+      ],
+      "order": "reverse",
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0001",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "export_format",
+        "feature_flag"
+      ],
+      "order": "forward",
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0001",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "export_format",
+        "feature_flag"
+      ],
+      "order": "reverse",
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "customer_sync",
+        "kyc_check",
+        "ledger_post",
+        "promo_code"
+      ],
+      "order": "forward",
+      "registry_id": "large_registry"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "1000",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "customer_sync",
+        "kyc_check",
+        "ledger_post",
+        "promo_code"
+      ],
+      "order": "reverse",
+      "registry_id": "large_registry"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0001",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "customer_sync",
+        "kyc_check",
+        "ledger_post",
+        "promo_code"
+      ],
+      "order": "forward",
+      "registry_id": "large_registry"
+    },
+    {
+      "actual_unreachable_ids": [],
+      "context_id": "0001",
+      "detector_collisions": {},
+      "false_positive": false,
+      "naive_duplicate_names": [
+        "customer_sync",
+        "kyc_check",
+        "ledger_post",
+        "promo_code"
+      ],
+      "order": "reverse",
+      "registry_id": "large_registry"
+    }
+  ],
+  "false_positives": 0,
+  "method": "Designated safe registry/context/order combinations where same-name implementations have mutually exclusive capability predicates; the context-conditioned detector must flag no collision and real SDK dispatch must leave no enabled implementation unreachable.",
+  "naive_flagged": 16,
+  "schema_version": 1,
+  "unexpected_unreachable": 0
+}

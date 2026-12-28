@@ -1,0 +1,6273 @@
+{
+  "combinations": 192,
+  "combinations_detail": [
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "lookup_customer",
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "lookup_customer": "r1_orders_support",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item",
+        "lookup_customer"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "lookup_customer": "r1_orders_support",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "lookup_customer",
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "lookup_customer": "r1_orders_support",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item",
+        "lookup_customer"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "lookup_customer": "r1_orders_support",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_other",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_other",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_other": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "lookup_customer__r1_orders_billing",
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_orders_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "order_status",
+        "catalog_item",
+        "lookup_customer__r1_orders_billing"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_orders_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "lookup_customer__r1_orders_billing",
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_orders_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "order_status",
+        "catalog_item",
+        "lookup_customer__r1_orders_billing"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_orders_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "catalog_item",
+        "order_status"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "lookup_customer__r1_orders_billing",
+        "lookup_customer",
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer": "r1_orders_support",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_orders_billing",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item",
+        "lookup_customer",
+        "lookup_customer__r1_orders_billing"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer": "r1_orders_support",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_orders_billing",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "lookup_customer__r1_orders_billing",
+        "lookup_customer",
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer": "r1_orders_support",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_orders_billing",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item",
+        "lookup_customer",
+        "lookup_customer__r1_orders_billing"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "lookup_customer": "r1_orders_support",
+        "lookup_customer__r1_orders_billing": "r1_orders_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_orders_billing",
+        "r1_orders_support",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_orders_billing": "lookup_customer__r1_orders_billing",
+        "r1_orders_support": "lookup_customer",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "catalog_item",
+        "order_status",
+        "order_note"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "order_note",
+        "order_status",
+        "catalog_item"
+      ],
+      "dispatch": {
+        "catalog_item": "r1_catalog_billing",
+        "order_note": "r1_note",
+        "order_status": "r1_status"
+      },
+      "enabled_ids": [
+        "r1_catalog_billing",
+        "r1_note",
+        "r1_status"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r1_catalog_billing": "catalog_item",
+        "r1_note": "order_note",
+        "r1_status": "order_status"
+      },
+      "registry_id": "orders_explicit",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "invoice_lookup__r2_invoice_admin",
+        "policy_check"
+      ],
+      "dispatch": {
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other",
+        "r2_invoice_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "policy_check",
+        "invoice_lookup__r2_invoice_admin"
+      ],
+      "dispatch": {
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other",
+        "r2_invoice_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "refund_helper__r2_refund_support",
+        "invoice_lookup",
+        "policy_check"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "policy_check": "r2_audit_other",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_other",
+        "r2_invoice_support",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "policy_check",
+        "invoice_lookup",
+        "refund_helper__r2_refund_support"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "policy_check": "r2_audit_other",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_other",
+        "r2_invoice_support",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "refund_helper__r2_refund_support",
+        "invoice_lookup__r2_invoice_admin",
+        "invoice_lookup",
+        "policy_check"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_other",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_other",
+        "r2_invoice_admin",
+        "r2_invoice_support",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "policy_check",
+        "invoice_lookup",
+        "invoice_lookup__r2_invoice_admin",
+        "refund_helper__r2_refund_support"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_other",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_other",
+        "r2_invoice_admin",
+        "r2_invoice_support",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_other"
+      },
+      "enabled_ids": [
+        "r2_audit_other"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_other": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "refund_helper",
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_refund_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_refund_billing": "refund_helper"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "policy_check",
+        "refund_helper"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_refund_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_refund_billing": "refund_helper"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "refund_helper",
+        "invoice_lookup__r2_invoice_admin",
+        "policy_check"
+      ],
+      "dispatch": {
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_invoice_admin",
+        "r2_refund_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+        "r2_refund_billing": "refund_helper"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "policy_check",
+        "invoice_lookup__r2_invoice_admin",
+        "refund_helper"
+      ],
+      "dispatch": {
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_invoice_admin",
+        "r2_refund_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+        "r2_refund_billing": "refund_helper"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "refund_helper",
+        "refund_helper__r2_refund_support",
+        "invoice_lookup",
+        "policy_check"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_invoice_support",
+        "r2_refund_billing",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_billing": "refund_helper",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "policy_check",
+        "invoice_lookup",
+        "refund_helper__r2_refund_support",
+        "refund_helper"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_invoice_support",
+        "r2_refund_billing",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_billing": "refund_helper",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "refund_helper",
+        "refund_helper__r2_refund_support",
+        "invoice_lookup__r2_invoice_admin",
+        "invoice_lookup",
+        "policy_check"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_invoice_admin",
+        "r2_invoice_support",
+        "r2_refund_billing",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_billing": "refund_helper",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "policy_check",
+        "invoice_lookup",
+        "invoice_lookup__r2_invoice_admin",
+        "refund_helper__r2_refund_support",
+        "refund_helper"
+      ],
+      "dispatch": {
+        "invoice_lookup": "r2_invoice_support",
+        "invoice_lookup__r2_invoice_admin": "r2_invoice_admin",
+        "policy_check": "r2_audit_billing",
+        "refund_helper": "r2_refund_billing",
+        "refund_helper__r2_refund_support": "r2_refund_support"
+      },
+      "enabled_ids": [
+        "r2_audit_billing",
+        "r2_invoice_admin",
+        "r2_invoice_support",
+        "r2_refund_billing",
+        "r2_refund_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check",
+        "r2_invoice_admin": "invoice_lookup__r2_invoice_admin",
+        "r2_invoice_support": "invoice_lookup",
+        "r2_refund_billing": "refund_helper",
+        "r2_refund_support": "refund_helper__r2_refund_support"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "policy_check"
+      ],
+      "dispatch": {
+        "policy_check": "r2_audit_billing"
+      },
+      "enabled_ids": [
+        "r2_audit_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r2_audit_billing": "policy_check"
+      },
+      "registry_id": "support_agents",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "triage_ticket",
+        "queue_owner",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin",
+        "r3_triage_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "close_case",
+        "queue_owner",
+        "triage_ticket"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin",
+        "r3_triage_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "queue_owner",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "close_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "queue_owner"
+      ],
+      "dispatch": {
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "triage_ticket",
+        "queue_owner",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin",
+        "r3_triage_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "close_case",
+        "queue_owner",
+        "triage_ticket"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin",
+        "r3_triage_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "queue_owner",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "close_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "queue_owner",
+        "escalate_case"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "escalate_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "queue_owner",
+        "escalate_case"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "escalate_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "triage_ticket",
+        "queue_owner",
+        "escalate_case",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin",
+        "r3_triage_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "close_case",
+        "escalate_case",
+        "queue_owner",
+        "triage_ticket"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin",
+        "r3_triage_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "queue_owner",
+        "escalate_case",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "close_case",
+        "escalate_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "triage_ticket__r3_triage_billing_support",
+        "queue_owner",
+        "escalate_case"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other",
+        "triage_ticket__r3_triage_billing_support": "r3_triage_billing_support"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other",
+        "r3_triage_billing_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner",
+        "r3_triage_billing_support": "triage_ticket__r3_triage_billing_support"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "escalate_case",
+        "queue_owner",
+        "triage_ticket__r3_triage_billing_support"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other",
+        "triage_ticket__r3_triage_billing_support": "r3_triage_billing_support"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other",
+        "r3_triage_billing_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner",
+        "r3_triage_billing_support": "triage_ticket__r3_triage_billing_support"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "queue_owner",
+        "escalate_case"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "escalate_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_other"
+      },
+      "enabled_ids": [
+        "r3_escalate",
+        "r3_queue_other"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_escalate": "escalate_case",
+        "r3_queue_other": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "triage_ticket__r3_triage_billing_support",
+        "triage_ticket",
+        "queue_owner",
+        "escalate_case",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin",
+        "triage_ticket__r3_triage_billing_support": "r3_triage_billing_support"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin",
+        "r3_triage_admin",
+        "r3_triage_billing_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket",
+        "r3_triage_billing_support": "triage_ticket__r3_triage_billing_support"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "close_case",
+        "escalate_case",
+        "queue_owner",
+        "triage_ticket",
+        "triage_ticket__r3_triage_billing_support"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin",
+        "triage_ticket": "r3_triage_admin",
+        "triage_ticket__r3_triage_billing_support": "r3_triage_billing_support"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin",
+        "r3_triage_admin",
+        "r3_triage_billing_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner",
+        "r3_triage_admin": "triage_ticket",
+        "r3_triage_billing_support": "triage_ticket__r3_triage_billing_support"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "queue_owner",
+        "escalate_case",
+        "close_case"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "close_case",
+        "escalate_case",
+        "queue_owner"
+      ],
+      "dispatch": {
+        "close_case": "r3_close",
+        "escalate_case": "r3_escalate",
+        "queue_owner": "r3_queue_admin"
+      },
+      "enabled_ids": [
+        "r3_close",
+        "r3_escalate",
+        "r3_queue_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r3_close": "close_case",
+        "r3_escalate": "escalate_case",
+        "r3_queue_admin": "queue_owner"
+      },
+      "registry_id": "admin_triage",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "export_format",
+        "profile_read"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "profile_read",
+        "export_format"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "export_format"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on"
+      },
+      "enabled_ids": [
+        "r4_export_on"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_on": "export_format"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "export_format"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on"
+      },
+      "enabled_ids": [
+        "r4_export_on"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_on": "export_format"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "feature_flag",
+        "export_format",
+        "audit_log",
+        "profile_read"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "profile_read",
+        "audit_log",
+        "export_format",
+        "feature_flag"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "feature_flag",
+        "export_format",
+        "audit_log"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "audit_log",
+        "export_format",
+        "feature_flag"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "feature_flag__r4_flag_support",
+        "export_format",
+        "profile_read"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "profile_read",
+        "export_format",
+        "feature_flag__r4_flag_support"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "feature_flag__r4_flag_support",
+        "export_format"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_export_on",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_on": "export_format",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "export_format",
+        "feature_flag__r4_flag_support"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_export_on",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_on": "export_format",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "feature_flag__r4_flag_support",
+        "feature_flag",
+        "export_format",
+        "audit_log",
+        "profile_read"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "profile_read",
+        "audit_log",
+        "export_format",
+        "feature_flag",
+        "feature_flag__r4_flag_support"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "feature_flag__r4_flag_support",
+        "feature_flag",
+        "export_format",
+        "audit_log"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "audit_log",
+        "export_format",
+        "feature_flag",
+        "feature_flag__r4_flag_support"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "export_format",
+        "profile_read"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_flag_billing",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "profile_read",
+        "export_format",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_flag_billing",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "export_format"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on",
+        "feature_flag__r4_flag_billing": "r4_flag_billing"
+      },
+      "enabled_ids": [
+        "r4_export_on",
+        "r4_flag_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_on": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "export_format",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on",
+        "feature_flag__r4_flag_billing": "r4_flag_billing"
+      },
+      "enabled_ids": [
+        "r4_export_on",
+        "r4_flag_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_on": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "feature_flag",
+        "export_format",
+        "audit_log",
+        "profile_read"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_flag_billing",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "profile_read",
+        "audit_log",
+        "export_format",
+        "feature_flag",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_flag_billing",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "feature_flag",
+        "export_format",
+        "audit_log"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin",
+        "r4_flag_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "audit_log",
+        "export_format",
+        "feature_flag",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin",
+        "r4_flag_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "feature_flag__r4_flag_support",
+        "export_format",
+        "profile_read"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_flag_billing",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "profile_read",
+        "export_format",
+        "feature_flag__r4_flag_support",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_off",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_export_off",
+        "r4_flag_billing",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_off": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "feature_flag__r4_flag_support",
+        "export_format"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_export_on",
+        "r4_flag_billing",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_export_on": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "export_format",
+        "feature_flag__r4_flag_support",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "export_format": "r4_export_on",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_export_on",
+        "r4_flag_billing",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_export_on": "export_format",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "feature_flag__r4_flag_support",
+        "feature_flag",
+        "export_format",
+        "audit_log",
+        "profile_read"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_flag_billing",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "profile_read",
+        "audit_log",
+        "export_format",
+        "feature_flag",
+        "feature_flag__r4_flag_support",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_off",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support",
+        "profile_read": "r4_profile"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_off",
+        "r4_flag_admin",
+        "r4_flag_billing",
+        "r4_flag_support",
+        "r4_profile"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_off": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support",
+        "r4_profile": "profile_read"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "feature_flag__r4_flag_billing",
+        "feature_flag__r4_flag_support",
+        "feature_flag",
+        "export_format",
+        "audit_log"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin",
+        "r4_flag_billing",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "audit_log",
+        "export_format",
+        "feature_flag",
+        "feature_flag__r4_flag_support",
+        "feature_flag__r4_flag_billing"
+      ],
+      "dispatch": {
+        "audit_log": "r4_audit",
+        "export_format": "r4_export_on",
+        "feature_flag": "r4_flag_admin",
+        "feature_flag__r4_flag_billing": "r4_flag_billing",
+        "feature_flag__r4_flag_support": "r4_flag_support"
+      },
+      "enabled_ids": [
+        "r4_audit",
+        "r4_export_on",
+        "r4_flag_admin",
+        "r4_flag_billing",
+        "r4_flag_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r4_audit": "audit_log",
+        "r4_export_on": "export_format",
+        "r4_flag_admin": "feature_flag",
+        "r4_flag_billing": "feature_flag__r4_flag_billing",
+        "r4_flag_support": "feature_flag__r4_flag_support"
+      },
+      "registry_id": "feature_flag_clique",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "account_lookup__r5_account_agent_admin",
+        "send_receipt__r5_receipt_admin",
+        "ping"
+      ],
+      "dispatch": {
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_ping",
+        "r5_receipt_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "ping",
+        "send_receipt__r5_receipt_admin",
+        "account_lookup__r5_account_agent_admin"
+      ],
+      "dispatch": {
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_ping",
+        "r5_receipt_admin"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "search_orders",
+        "send_receipt",
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "send_receipt": "r5_receipt_support"
+      },
+      "enabled_ids": [
+        "r5_ping",
+        "r5_receipt_support",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "ping",
+        "send_receipt",
+        "search_orders"
+      ],
+      "dispatch": {
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "send_receipt": "r5_receipt_support"
+      },
+      "enabled_ids": [
+        "r5_ping",
+        "r5_receipt_support",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "search_orders",
+        "account_lookup__r5_account_agent_admin",
+        "send_receipt",
+        "send_receipt__r5_receipt_admin",
+        "ping"
+      ],
+      "dispatch": {
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "send_receipt": "r5_receipt_support",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_ping",
+        "r5_receipt_admin",
+        "r5_receipt_support",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "ping",
+        "send_receipt__r5_receipt_admin",
+        "send_receipt",
+        "account_lookup__r5_account_agent_admin",
+        "search_orders"
+      ],
+      "dispatch": {
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "send_receipt": "r5_receipt_support",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_ping",
+        "r5_receipt_admin",
+        "r5_receipt_support",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "search_orders__r5_search_billing",
+        "account_lookup",
+        "ping"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "ping": "r5_ping",
+        "search_orders__r5_search_billing": "r5_search_billing"
+      },
+      "enabled_ids": [
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_search_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_search_billing": "search_orders__r5_search_billing"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "ping",
+        "account_lookup",
+        "search_orders__r5_search_billing"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "ping": "r5_ping",
+        "search_orders__r5_search_billing": "r5_search_billing"
+      },
+      "enabled_ids": [
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_search_billing"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_search_billing": "search_orders__r5_search_billing"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "search_orders__r5_search_billing",
+        "account_lookup__r5_account_agent_admin",
+        "account_lookup",
+        "send_receipt__r5_receipt_admin",
+        "ping"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "search_orders__r5_search_billing": "r5_search_billing",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_receipt_admin",
+        "r5_search_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+        "r5_search_billing": "search_orders__r5_search_billing"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "ping",
+        "send_receipt__r5_receipt_admin",
+        "account_lookup",
+        "account_lookup__r5_account_agent_admin",
+        "search_orders__r5_search_billing"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "search_orders__r5_search_billing": "r5_search_billing",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_receipt_admin",
+        "r5_search_billing"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+        "r5_search_billing": "search_orders__r5_search_billing"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "search_orders__r5_search_billing",
+        "search_orders",
+        "account_lookup",
+        "send_receipt",
+        "ping"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "search_orders__r5_search_billing": "r5_search_billing",
+        "send_receipt": "r5_receipt_support"
+      },
+      "enabled_ids": [
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_receipt_support",
+        "r5_search_billing",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_billing": "search_orders__r5_search_billing",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "ping",
+        "send_receipt",
+        "account_lookup",
+        "search_orders",
+        "search_orders__r5_search_billing"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "search_orders__r5_search_billing": "r5_search_billing",
+        "send_receipt": "r5_receipt_support"
+      },
+      "enabled_ids": [
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_receipt_support",
+        "r5_search_billing",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_billing": "search_orders__r5_search_billing",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "search_orders__r5_search_billing",
+        "search_orders",
+        "account_lookup__r5_account_agent_admin",
+        "account_lookup",
+        "send_receipt",
+        "send_receipt__r5_receipt_admin",
+        "ping"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "search_orders__r5_search_billing": "r5_search_billing",
+        "send_receipt": "r5_receipt_support",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_receipt_admin",
+        "r5_receipt_support",
+        "r5_search_billing",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_billing": "search_orders__r5_search_billing",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "ping",
+        "send_receipt__r5_receipt_admin",
+        "send_receipt",
+        "account_lookup",
+        "account_lookup__r5_account_agent_admin",
+        "search_orders",
+        "search_orders__r5_search_billing"
+      ],
+      "dispatch": {
+        "account_lookup": "r5_account_agent_billing",
+        "account_lookup__r5_account_agent_admin": "r5_account_agent_admin",
+        "ping": "r5_ping",
+        "search_orders": "r5_search_support",
+        "search_orders__r5_search_billing": "r5_search_billing",
+        "send_receipt": "r5_receipt_support",
+        "send_receipt__r5_receipt_admin": "r5_receipt_admin"
+      },
+      "enabled_ids": [
+        "r5_account_agent_admin",
+        "r5_account_agent_billing",
+        "r5_ping",
+        "r5_receipt_admin",
+        "r5_receipt_support",
+        "r5_search_billing",
+        "r5_search_support"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_account_agent_admin": "account_lookup__r5_account_agent_admin",
+        "r5_account_agent_billing": "account_lookup",
+        "r5_ping": "ping",
+        "r5_receipt_admin": "send_receipt__r5_receipt_admin",
+        "r5_receipt_support": "send_receipt",
+        "r5_search_billing": "search_orders__r5_search_billing",
+        "r5_search_support": "search_orders"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "ping"
+      ],
+      "dispatch": {
+        "ping": "r5_ping"
+      },
+      "enabled_ids": [
+        "r5_ping"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r5_ping": "ping"
+      },
+      "registry_id": "multi_collision",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "profile_read"
+      ],
+      "dispatch": {
+        "health_ping": "r6_health_ping",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_health_ping",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_health_ping": "health_ping",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0000",
+      "declared_names": [
+        "profile_read",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "health_ping": "r6_health_ping",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_health_ping",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_health_ping": "health_ping",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0001",
+      "declared_names": [
+        "export_csv",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "kyc_check__r6_kyc_admin",
+        "ledger_post",
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "profile_read"
+      ],
+      "dispatch": {
+        "health_ping": "r6_health_ping",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_ledger_admin",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_ledger_admin": "ledger_post",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0010",
+      "declared_names": [
+        "profile_read",
+        "metrics_read",
+        "health_ping",
+        "promo_code",
+        "ledger_post",
+        "kyc_check__r6_kyc_admin"
+      ],
+      "dispatch": {
+        "health_ping": "r6_health_ping",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_ledger_admin",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_ledger_admin": "ledger_post",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0011",
+      "declared_names": [
+        "export_csv",
+        "metrics_read",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "customer_sync",
+        "ledger_post__r6_ledger_support",
+        "promo_code",
+        "health_ping",
+        "profile_read"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "health_ping": "r6_health_ping",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_ledger_support",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0100",
+      "declared_names": [
+        "profile_read",
+        "health_ping",
+        "promo_code",
+        "ledger_post__r6_ledger_support",
+        "customer_sync"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "health_ping": "r6_health_ping",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_ledger_support",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0101",
+      "declared_names": [
+        "export_csv",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "customer_sync",
+        "kyc_check__r6_kyc_admin",
+        "ledger_post__r6_ledger_support",
+        "ledger_post",
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "profile_read"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "health_ping": "r6_health_ping",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_ledger_admin",
+        "r6_ledger_support",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_ledger_admin": "ledger_post",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0110",
+      "declared_names": [
+        "profile_read",
+        "metrics_read",
+        "health_ping",
+        "promo_code",
+        "ledger_post",
+        "ledger_post__r6_ledger_support",
+        "kyc_check__r6_kyc_admin",
+        "customer_sync"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "health_ping": "r6_health_ping",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_ledger_admin",
+        "r6_ledger_support",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_ledger_admin": "ledger_post",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "0111",
+      "declared_names": [
+        "export_csv",
+        "metrics_read",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": false,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "customer_sync__r6_customer_billing",
+        "kyc_check",
+        "promo_code",
+        "health_ping",
+        "profile_read"
+      ],
+      "dispatch": {
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_health_ping",
+        "r6_kyc_billing",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_billing": "kyc_check",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1000",
+      "declared_names": [
+        "profile_read",
+        "health_ping",
+        "promo_code",
+        "kyc_check",
+        "customer_sync__r6_customer_billing"
+      ],
+      "dispatch": {
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_health_ping",
+        "r6_kyc_billing",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_billing": "kyc_check",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1001",
+      "declared_names": [
+        "export_csv",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "customer_sync__r6_customer_billing",
+        "kyc_check__r6_kyc_admin",
+        "kyc_check",
+        "ledger_post",
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "profile_read"
+      ],
+      "dispatch": {
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_kyc_billing",
+        "r6_ledger_admin",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_kyc_billing": "kyc_check",
+        "r6_ledger_admin": "ledger_post",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1010",
+      "declared_names": [
+        "profile_read",
+        "metrics_read",
+        "health_ping",
+        "promo_code",
+        "ledger_post",
+        "kyc_check",
+        "kyc_check__r6_kyc_admin",
+        "customer_sync__r6_customer_billing"
+      ],
+      "dispatch": {
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_kyc_billing",
+        "r6_ledger_admin",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_kyc_billing": "kyc_check",
+        "r6_ledger_admin": "ledger_post",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1011",
+      "declared_names": [
+        "export_csv",
+        "metrics_read",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": false
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "customer_sync__r6_customer_billing",
+        "customer_sync",
+        "kyc_check",
+        "ledger_post__r6_ledger_support",
+        "promo_code",
+        "health_ping",
+        "profile_read"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_kyc_billing",
+        "r6_ledger_support",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_billing": "kyc_check",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1100",
+      "declared_names": [
+        "profile_read",
+        "health_ping",
+        "promo_code",
+        "ledger_post__r6_ledger_support",
+        "kyc_check",
+        "customer_sync",
+        "customer_sync__r6_customer_billing"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_kyc_billing",
+        "r6_ledger_support",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_billing": "kyc_check",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1101",
+      "declared_names": [
+        "export_csv",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": false,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "customer_sync__r6_customer_billing",
+        "customer_sync",
+        "kyc_check__r6_kyc_admin",
+        "kyc_check",
+        "ledger_post__r6_ledger_support",
+        "ledger_post",
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "profile_read"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_kyc_billing",
+        "r6_ledger_admin",
+        "r6_ledger_support",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_kyc_billing": "kyc_check",
+        "r6_ledger_admin": "ledger_post",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1110",
+      "declared_names": [
+        "profile_read",
+        "metrics_read",
+        "health_ping",
+        "promo_code",
+        "ledger_post",
+        "ledger_post__r6_ledger_support",
+        "kyc_check",
+        "kyc_check__r6_kyc_admin",
+        "customer_sync",
+        "customer_sync__r6_customer_billing"
+      ],
+      "dispatch": {
+        "customer_sync": "r6_customer_support",
+        "customer_sync__r6_customer_billing": "r6_customer_billing",
+        "health_ping": "r6_health_ping",
+        "kyc_check": "r6_kyc_billing",
+        "kyc_check__r6_kyc_admin": "r6_kyc_admin",
+        "ledger_post": "r6_ledger_admin",
+        "ledger_post__r6_ledger_support": "r6_ledger_support",
+        "metrics_read": "r6_metrics_read",
+        "profile_read": "r6_profile_read",
+        "promo_code": "r6_promo_ga"
+      },
+      "enabled_ids": [
+        "r6_customer_billing",
+        "r6_customer_support",
+        "r6_health_ping",
+        "r6_kyc_admin",
+        "r6_kyc_billing",
+        "r6_ledger_admin",
+        "r6_ledger_support",
+        "r6_metrics_read",
+        "r6_profile_read",
+        "r6_promo_ga"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": false,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_customer_billing": "customer_sync__r6_customer_billing",
+        "r6_customer_support": "customer_sync",
+        "r6_health_ping": "health_ping",
+        "r6_kyc_admin": "kyc_check__r6_kyc_admin",
+        "r6_kyc_billing": "kyc_check",
+        "r6_ledger_admin": "ledger_post",
+        "r6_ledger_support": "ledger_post__r6_ledger_support",
+        "r6_metrics_read": "metrics_read",
+        "r6_profile_read": "profile_read",
+        "r6_promo_ga": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "promo_code",
+        "health_ping",
+        "metrics_read",
+        "export_csv"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "forward",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    },
+    {
+      "context_id": "1111",
+      "declared_names": [
+        "export_csv",
+        "metrics_read",
+        "health_ping",
+        "promo_code"
+      ],
+      "dispatch": {
+        "export_csv": "r6_export_csv",
+        "health_ping": "r6_health_ping",
+        "metrics_read": "r6_metrics_read",
+        "promo_code": "r6_promo_beta"
+      },
+      "enabled_ids": [
+        "r6_export_csv",
+        "r6_health_ping",
+        "r6_metrics_read",
+        "r6_promo_beta"
+      ],
+      "flags": {
+        "admin": true,
+        "beta": true,
+        "billing": true,
+        "support": true
+      },
+      "order": "reverse",
+      "public_names": {
+        "r6_export_csv": "export_csv",
+        "r6_health_ping": "health_ping",
+        "r6_metrics_read": "metrics_read",
+        "r6_promo_beta": "promo_code"
+      },
+      "registry_id": "large_registry",
+      "unreachable_ids": []
+    }
+  ],
+  "expected_combinations": 192,
+  "feasible_registries": [
+    "orders_explicit",
+    "support_agents",
+    "admin_triage",
+    "feature_flag_clique",
+    "multi_collision",
+    "large_registry"
+  ],
+  "method": "Every solver-feasible alias plan is rebuilt with real FunctionTool and Agent.as_tool registrations and replayed across all 16 contexts and both orders through Runner.",
+  "min_rename_checks": [
+    {
+      "oracle_min": 1,
+      "registry_id": "orders_explicit",
+      "repair_excess": 0,
+      "repaired_renames": 1,
+      "solver_excess": 0,
+      "solver_min": 1
+    },
+    {
+      "oracle_min": 2,
+      "registry_id": "support_agents",
+      "repair_excess": 0,
+      "repaired_renames": 2,
+      "solver_excess": 0,
+      "solver_min": 2
+    },
+    {
+      "oracle_min": 1,
+      "registry_id": "admin_triage",
+      "repair_excess": 0,
+      "repaired_renames": 1,
+      "solver_excess": 0,
+      "solver_min": 1
+    },
+    {
+      "oracle_min": 2,
+      "registry_id": "feature_flag_clique",
+      "repair_excess": 0,
+      "repaired_renames": 2,
+      "solver_excess": 0,
+      "solver_min": 2
+    },
+    {
+      "oracle_min": 3,
+      "registry_id": "multi_collision",
+      "repair_excess": 0,
+      "repaired_renames": 3,
+      "solver_excess": 0,
+      "solver_min": 3
+    },
+    {
+      "oracle_min": 3,
+      "registry_id": "large_registry",
+      "repair_excess": 0,
+      "repaired_renames": 3,
+      "solver_excess": 0,
+      "solver_min": 3
+    }
+  ],
+  "order_dependent": 0,
+  "order_dependent_detail": [],
+  "protected_changes": 0,
+  "protected_changes_detail": [],
+  "renames_by_registry": {
+    "admin_triage": 1,
+    "feature_flag_clique": 2,
+    "large_registry": 3,
+    "multi_collision": 3,
+    "orders_explicit": 1,
+    "support_agents": 2
+  },
+  "renames_total": 12,
+  "schema_version": 1,
+  "unreachable": 0,
+  "unreachable_combinations": 0
+}

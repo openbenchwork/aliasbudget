@@ -1,0 +1,545 @@
+{
+  "collision_families": 2,
+  "family_unreachable_pairs": {
+    "agent_derived": 16,
+    "explicit_duplicate": 56,
+    "mutually_exclusive": 0,
+    "unique": 0
+  },
+  "method": "Unique (registry_id, implementation_id, context_id) triples where the implementation is capability-enabled and is not the implementation dispatched by the real SDK for its public name in at least one registration order; observed from actual Runner dispatch.",
+  "per_registry": {
+    "admin_triage": 2,
+    "feature_flag_clique": 18,
+    "large_registry": 12,
+    "multi_collision": 12,
+    "orders_explicit": 4,
+    "protected_agent_infeasible": 8,
+    "protected_explicit_infeasible": 8,
+    "support_agents": 8
+  },
+  "registry_by_id_checked": 8,
+  "registry_ids": [
+    "orders_explicit",
+    "support_agents",
+    "admin_triage",
+    "feature_flag_clique",
+    "multi_collision",
+    "large_registry",
+    "protected_explicit_infeasible",
+    "protected_agent_infeasible"
+  ],
+  "schema_version": 1,
+  "unreachable_combinations": 58,
+  "unreachable_order_combo_pairs": 74,
+  "unreachable_pairs": 72,
+  "unreachable_pairs_detail": [
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r3_triage_admin",
+      "protected": false,
+      "registry_id": "admin_triage"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r3_triage_billing_support",
+      "protected": false,
+      "registry_id": "admin_triage"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_admin",
+      "protected": true,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "0111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_admin",
+      "protected": true,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1010",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_admin",
+      "protected": true,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1011",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_admin",
+      "protected": true,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_admin",
+      "protected": true,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_admin",
+      "protected": true,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1010",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_billing",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1011",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_billing",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_billing",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1101",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_billing",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_billing",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_billing",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_support",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "0111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_support",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_support",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1101",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_support",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_support",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r4_flag_support",
+      "protected": false,
+      "registry_id": "feature_flag_clique"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_customer_billing",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_customer_billing",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_customer_support",
+      "protected": true,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_customer_support",
+      "protected": true,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1010",
+      "family": "agent_derived",
+      "implementation_id": "r6_kyc_admin",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r6_kyc_admin",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1010",
+      "family": "agent_derived",
+      "implementation_id": "r6_kyc_billing",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r6_kyc_billing",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_ledger_admin",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_ledger_admin",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_ledger_support",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r6_ledger_support",
+      "protected": false,
+      "registry_id": "large_registry"
+    },
+    {
+      "context_id": "1010",
+      "family": "agent_derived",
+      "implementation_id": "r5_account_agent_admin",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r5_account_agent_admin",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1010",
+      "family": "agent_derived",
+      "implementation_id": "r5_account_agent_billing",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r5_account_agent_billing",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_receipt_admin",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_receipt_admin",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_receipt_support",
+      "protected": true,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_receipt_support",
+      "protected": true,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_search_billing",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_search_billing",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_search_support",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r5_search_support",
+      "protected": false,
+      "registry_id": "multi_collision"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r1_orders_billing",
+      "protected": false,
+      "registry_id": "orders_explicit"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r1_orders_billing",
+      "protected": false,
+      "registry_id": "orders_explicit"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r1_orders_support",
+      "protected": true,
+      "registry_id": "orders_explicit"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r1_orders_support",
+      "protected": true,
+      "registry_id": "orders_explicit"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r8_export_admin",
+      "protected": false,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r8_export_admin",
+      "protected": false,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r8_export_support",
+      "protected": false,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r8_export_support",
+      "protected": false,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1010",
+      "family": "agent_derived",
+      "implementation_id": "r8_priority_admin",
+      "protected": true,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r8_priority_admin",
+      "protected": true,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1010",
+      "family": "agent_derived",
+      "implementation_id": "r8_priority_billing",
+      "protected": true,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r8_priority_billing",
+      "protected": true,
+      "registry_id": "protected_agent_infeasible"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_legacy",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1101",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_legacy",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_legacy",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_legacy",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1100",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_new",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1101",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_new",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_new",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "1111",
+      "family": "explicit_duplicate",
+      "implementation_id": "r7_place_new",
+      "protected": true,
+      "registry_id": "protected_explicit_infeasible"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r2_invoice_admin",
+      "protected": false,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r2_invoice_admin",
+      "protected": false,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "0110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r2_invoice_support",
+      "protected": true,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "1110",
+      "family": "explicit_duplicate",
+      "implementation_id": "r2_invoice_support",
+      "protected": true,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "1100",
+      "family": "agent_derived",
+      "implementation_id": "r2_refund_billing",
+      "protected": true,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r2_refund_billing",
+      "protected": true,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "1100",
+      "family": "agent_derived",
+      "implementation_id": "r2_refund_support",
+      "protected": false,
+      "registry_id": "support_agents"
+    },
+    {
+      "context_id": "1110",
+      "family": "agent_derived",
+      "implementation_id": "r2_refund_support",
+      "protected": false,
+      "registry_id": "support_agents"
+    }
+  ],
+  "verified_families": [
+    "explicit_duplicate",
+    "agent_derived"
+  ]
+}
